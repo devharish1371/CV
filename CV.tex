@@ -1,0 +1,253 @@
+%% start of file `template.tex'.
+%% 
+%% Original Copyright 2006-2013 Xavier Danaux (xdanaux@gmail.com).
+%% Modified Copyright 2021-2022: Rajib Das Bhagat (rajibdasbhagat@gmail.com).
+%
+% This work may be distributed and/or modified under the
+% conditions of the LaTeX Project Public License version 1.3c,
+% available at http://www.latex-project.org/lppl/.
+
+
+\documentclass[11pt,a4paper,sans]{moderncv}        % possible options include font size ('10pt', '11pt' and '12pt'), paper size ('a4paper', 'letterpaper', 'a5paper', 'legalpaper', 'executivepaper' and 'landscape') and font family ('sans' and 'roman')
+
+% moderncv themes
+\moderncvstyle{banking}                            % style options are 'casual' (default), 'classic', 'oldstylef' and 'banking'
+\moderncvcolor{black}                                % color options 'blue' (default), 'orange', 'green', 'red', 'purple', 'grey' and 'black'
+%\renewcommand{\familydefault}{\sfdefault}         % to set the default font; use '\sfdefault' for the default sans serif font, '\rmdefault' for the default roman one, or any tex font name
+%\nopagenumbers{}                                  % uncomment to suppress automatic page numbering for CVs longer than one page
+
+% character encoding
+\usepackage[utf8]{inputenc}                       % if you are not using xelatex ou lualatex, replace by the encoding you are using
+%\usepackage{CJKutf8}                              % if you need to use CJK to typeset your resume in Chinese, Japanese or Korean
+\usepackage{fontawesome}
+% adjust the page margins
+\usepackage[scale=0.9]{geometry}
+%\setlength{\hintscolumnwidth}{3cm}                % if you want to change the width of the column with the dates
+%\setlength{\makecvtitlenamewidth}{10cm}           % for the 'classic' style, if you want to force the width allocated to your name and avoid line breaks. be careful though, the length is normally calculated to avoid any overlap with your personal info; use this at your own typographical risks...
+
+
+% personal data
+\name{N}{Devharish}
+\title{}
+\insti{Indian Institute of Technology Madras (India)}
+%\extrainfo{Placement Registration Number: Y/33/CS/20/067}
+\address{City}{State, Country}
+% optional, remove / comment the line if not wanted; the "postcode city" and and "country" arguments can be omitted or provided empty
+\phone[mobile]{xxxxxxxxxx}                   % optional, remove / comment the line if not wanted
+%\phone[fixed]{+2~(345)~678~901}                    % optional, remove / comment the line if not wanted
+%\phone[fax]{+3~(456)~789~012}                      % optional, remove / comment the line if not wanted
+\email{xxxxxx@gmail.com}                               % optional, remove / comment the line if not wanted
+\homepage{https://www.linkedin.com/in/devharish-n}                         % optional, remove / comment the line if not wanted
+
+\extrainfo{\homepagesymbol \httplink{https://github.com/devharish1371}}
+                % optional, remove / comment the line if not wanted
+\photo[64pt][0.4pt]{logo.png}                       % optional, remove / comment the line if not wanted; '64pt' is the height the picture must be resized to, 0.4pt is the thickness of the frame around it (put it to 0pt for no frame) and 'picture' is the name of the picture file
+%\quote{Love thy journey, never thy destination!}                           
+%----------------------------------------------------------------------------------
+%            content
+%----------------------------------------------------------------------------------
+\begin{document}
+%\begin{CJK*}{UTF8}{gbsn}                          % to typeset your resume in Chinese using CJK
+%-----       resume       ---------------------------------------------------------
+%\makecvtitle
+\hypersetup{
+    linkcolor=blue,
+    filecolor=magenta,      
+    urlcolor=cyan,
+}
+\urlstyle{same}
+
+\noindent
+\begin{minipage}{.78\textwidth}
+ \makecvtitle
+\end{minipage}%
+\begin{minipage}{.30\textwidth}
+  \centering
+  \includegraphics[height=3cm]{logo.png}
+\end{minipage}
+\vspace{-1em}
+\section{Education}
+\begin{cvcolumns}
+    \cvcolumn[0.35]{~~~~~~~~~~~~~~~~Program}
+    {
+        \cvcolumncell {~\textit{ {{\textcolor{blue}{M.tech }}}} (Industrial Mathematics and Scientific Computing)}
+        \cvcolumncell {} 
+        \cvcolumncell {~\textit{ {\href{https://drive.google.com/file/d/12pbgujfsPmoK-hHZXGh6c9_03i9g879M/view?usp=sharing}{\textcolor{blue}{BS-MS }}}} (Mathematical Sciences and Minor in Computational and Data Sciences)}
+        \cvcolumncell {}     
+        \cvcolumncell {~\textit{ {\href{}{\textcolor{blue}{12th Grade}}}}}
+        \cvcolumncell {}
+        \cvcolumncell {~\textit{ {\href{https://drive.google.com/file/d/1L7bklQjBlrcIwT7ZyuiMBuDnw9HG4MQp/view?usp=sharing}{\textcolor{blue}{10th Grade}}}}}
+        \cvcolumncell {}
+    }
+    \cvcolumn[0.38]{~~~~~~~~~~~~~Institution/Board}
+    {
+        \cvcolumncell{~Indian Institute of Technology Madras}
+        \cvcolumncell{\textit{~~~~~~~~~~~~~~~~~~~~~~~Chennai, Tamilnadu}} 
+        \cvcolumncell{~IISER Kolkata}
+        \cvcolumncell{\textit{~~~~~~~~~~~~~~~~~~~~~~~Nadia, West Bengal}}
+        \cvcolumncell{~Achariya Bala Siksha Mandir (CBSE)}
+        \cvcolumncell{\textit{~~~~~~~~~~~~~~~~~~~~~~~~Puducherry}}
+        \cvcolumncell{~Achariya Bala Siksha Mandir (CBSE)}
+        \cvcolumncell{\textit{~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~Puducherry}}
+    }
+    
+    \cvcolumn[0.08]{~~~\%/CGPA}
+    {   \cvcolumncell{\textbf{~~~~7.57/10}}
+        \cvcolumncell{} 
+        \cvcolumncell{\textbf{~~~~7.07/10}}
+        \cvcolumncell{}
+        \cvcolumncell{\textbf{~~~~87\%}}
+        \cvcolumncell{}
+        \cvcolumncell{\textbf{~~~~10/10}}
+    }
+      
+    \cvcolumn{~~~~~~~~~~~~Year}
+    {
+        \cvcolumncell{~~~~~~~~~~2025-Present}
+        \cvcolumncell{}    
+        \cvcolumncell{~~~~~~~~~~2020-2025}
+        \cvcolumncell{}
+        \cvcolumncell{~~~~~~~~~~2019}
+        \cvcolumncell{}
+        \cvcolumncell{~~~~~~~~~~2017}
+    }
+\end{cvcolumns}
+\vspace{-2em}
+
+\section{Internships}
+
+\cventry{AGC Asia Pacific}{Winter Intern}
+{1. \textit{{\href{https://drive.google.com/file/d/1zvwGQnBtqLk5D8PKr_AqmdhWGrTkAs5w/view?usp=sharing}{\textcolor{blue}{~Ideation AI: Autonomous Research Idea Generation via Knowledge Graphs and MCTS}}}} }{Aug 2024 - April 2025}{}{}
+\cvlistitem{Developed \textbf{Research Agent}, a framework combining \textit{\textbf{knowledge graph construction}, \textbf{Monte Carlo Tree Search}}, and a \textit{\textbf{structured extraction}} pipeline to automate scientific ideation from literature.}
+\cvlistitem{Addressed cognitive limits in research gap detection by enabling systematic, traceable hypothesis generation with 0.79 average quality score across 5 novel proposals derived from 10 source papers.}
+
+\cvlistitem{\textit{Keywords: Agentic AI, Knoweldge Graph, MCTS, Ensemble, Graph Search}}
+%\cvlistitem{Language(used): Python}
+%\cvlistitem{Tools/Libraries (used): Anaconda (Spyder), GPU }
+
+\vspace{2mm}
+
+\vspace{-2em}
+\section{Research Experience}
+\cventry{IISER Kolkata}{(MS / Guide: Dr. Kripabandhu Ghosh)}
+{1. \textit{{\href{https://drive.google.com/file/d/14tFJ9OQokNRrnvgm9mV7BBi_alD10x1r/view?usp=sharing}{\textcolor{blue}{~MS Thesis}}}} }{Aug 2024 - April 2025}{}{}
+\cvlistitem{Large Language Models through the lens of
+Causality}
+\cvlistitem{Investigated the integration of Large Language Model's (LLMs) generative knowledge into reinforcement learning based models for causal  discovery}
+\cvlistitem{\textit{Keywords: RL,LLM,gcastle,DAG,pytorch,Causilty,Transformers}}
+%\cvlistitem{Language(used): Python}
+%\cvlistitem{Tools/Libraries (used): Anaconda (Spyder), GPU }
+
+\vspace{2mm}
+\cventry{IISER Kolkata}{(MS / Guide: Dr. Kripabandhu Ghosh)}
+{2. \textit{{\href{https://drive.google.com/file/d/1UDhA7kpMbiI0_7AnLKZLLfDn2B0zzKZk/view?usp=sharing}{\textcolor{blue}{~SYNC: Synergizing Generative Knowledge with Data for Causal DAG Discovery}}} }}{Nov 2024 - Jan 2025}{}{}
+\cvlistitem{Developed \textbf{SYNC}, a framework combining generative priors, reinforcement learning, and a dual-encoder architecture.}
+\cvlistitem{Addressed challenges in handling mixed and non-linear data types.}
+\cvlistitem{Achieved reduced computational overhead and enhanced scalability in causal discovery tasks.}
+\cvlistitem{\textit{Keywords: Pytorch, Transformer, Generative AI, Prompt, gcastle, Causlity, DAGs, Graphs }}
+%\cvlistitem{Language: HTML, PHP, MySql}
+%\cvlistitem{Tools: PhpMyAdmin, Xampp, Abode Dreamweaver}
+
+\vspace{2mm}
+\cventry{IISER Kolkata}{(MS / Guide: Dr. Kripabandhu Ghosh)}
+{3. \textit{{\href{https://drive.google.com/file/d/1gAG9F5rYV3RaF7IIAeeRcThkkSMQcWkQ/view?usp=sharing}{\textcolor{blue}{~Can LLMs Discover Full Causal Graphs in One Step?}}} }}{Aug 2024-Nov 2024}{}{}
+\cvlistitem{Proposed a systematic framework to evaluate LLMs' ability to infer causal relationships.}
+\cvlistitem{Investigated two approaches:(1) Prompt-based full-graph discovery using LLMs' domain knowledge, (2) Data-driven modeling of multivariate statistical relationships.}
+\cvlistitem{Aimed to unify generative knowledge and data-driven methods for robust causal inference.}
+\cvlistitem{\textit{Keywords: Generative AI, Transformers, LLMs, Pytorch,HuggingFace, Causlity, DAGs, Prompt, gcastle}}
+
+%\cvlistitem{Language: VB}
+%\cvlistitem{Tools: Visual Basic }
+
+\vspace{-1em}
+\section{Projects}
+
+\cventry{IIT Madras}{(BS/ Self Project)}
+{1. \textit{{\href{https://github.com/devharish1371/Projects/tree/d805ed82b4096f956184f7dd473a9507be1648aa/quant_analysis}{\textcolor{blue}{LLM-Augmented Anomaly Detection and Causal Attribution in Financial Markets}}}} }{July 2025}{}{}
+\cvlistitem{Engineered a modular quantitative analysis framework for detecting market anomalies using benchmark-adjusted \textbf{Z-scores} and \textbf{volatility}-regime modeling.}
+\cvlistitem{Implemented multi-source historical news retrieval and embedded event headlines using \textbf{Sentence-BERT}, enabling high-dimensional similarity search via FAISS.}
+\cvlistitem{Integrated \textbf{Large Language Models (Groq API)} to perform contextualized causal attribution, generating interpretable narratives for anomalous market movements.}
+
+
+\cventry{IISER Kolkata}{(BS / Faculty: Prof. Koel Das)}
+{2. \textit{{\href{https://github.com/devharish1371/Projects}{\textcolor{blue}{Machine Learning and Network Analysis}}}}
+}{April 2024}{}{}
+\cvlistitem{Spectral Reflectance Analysis and Classification of Rock Samples Using Machine Learning and Network Analysis}
+\cvlistitem{Used \textbf{Principal Component Analysis (PCA)} for dimensionality reduction, Trained a \textbf{Random Forest model} for classification, comparing its performance to a benchmark linear SVM. Network analysis and \textbf{agglomerative hierarchical clustering} were also performed to analyze data structure and groupings}
+
+
+\vspace{2mm}
+\cventry{IISER Kolkata}{(BS/ Self Project)}
+{3. \textit{{\href{https://github.com/devharish1371/Projects}{\textcolor{blue}{Context-aware Sentiment Analysis with Transformer Models}}}} }{March 2024}{}{}
+\cvlistitem{Extracted rich contextual embeddings from Large Language Models (LLMs) through probing techniques and analyzed the earliest embedding layers to identify those containing refined sentiment information from natural language.}
+\cvlistitem{Utilized linear layers on these embeddings to perform sentiment analysis, achieving effective results}
+
+
+\cventry{IISER Kolkata}{(BS/ Self Project)}
+{4. \textit{{\href{https://github.com/devharish1371/Projects}{\textcolor{blue}{Graph-based Anomaly Detection in Financial Networks}}}} }{Feb 2024}{}{}
+\cvlistitem{Detected anomalies in financial transactions using graph-based methods.}
+\cvlistitem{Techniques: graph theory, GNNs, unsupervised learning, clustering algorithms.}
+
+
+\vspace{2mm}
+\cventry{IISER Kolkata}{(BS/ Self Project)}
+{5. \textit{{\href{https://github.com/devharish1371/Projects}{\textcolor{blue}{Image Classification with Convolutional Neural Networks(CNNs)}}}} }{Jan 2024}{}{}
+\cvlistitem{Built and trained a CNN for image classification.}
+\cvlistitem{Used Publicly available datasets like MNIST, CFIR-10 and CFIR-100}
+
+%\cvlistitem{Language: Java}
+%\cvlistitem{Tools: Eclipse}
+
+%\vspace{-1em}
+\vspace{-1em}
+\section{Relevant Course Work}
+\cventry{IISER Kolkata}{(Core and electives)}{1. \href{https://drive.google.com/file/d/1P47MwgApTH3fuE_muqsX-3KOy8ouX_mz/view?usp=sharing}{\textcolor{blue}{Key Courses}}}{August 2020-April 2025}{}{}
+
+\cvlistitem{{Course}: Introduction to Graph Theory and Combinatorics, Statistics I, Natural Language Processing, Statistical Inference, Machine Learning and Network Analysis, Linear Models, Aritifical Intelligence and Search Methods, Information Retrieval and Web Search, Non Parametric Statistics, Regression Analysis, Probablity II. }
+\cvlistitem{{Lab}: Introduction to Computation (Python), Programming and Data Structures I (C), Machine Learning and Network Analysis(Python)}
+
+\cventry{NPTEL (IIT Kharagpur)}{(Online cerfication)}{1. \href{https://drive.google.com/file/d/1swX1tLinKesLIdON7zocIqaNMroDd1LY/view?usp=drivesdk}{\textcolor{blue}{Data Mining}} - 90\%}{Jan 2023-March 2023}{}{}
+
+
+
+\vspace{-1em}
+\section{Technical Skills}
+\cvlistdoubleitem{
+{Programming Language}: Python, JavaScript, Julia.}{
+{Statistical Tools}: MATLAB, SciPy, StatsModels.}
+
+
+
+\cvlistdoubleitem{
+{IR Tool}: Pylucene.}{
+{Operating System}: Windows, Linux}
+
+\cvlistitem{ML \& AI: Pytorch, Scikit-Learn, Langchain, RAG, Langsmith, gcastle, CDT, bnlearn.}
+
+\cvlistitem{{Documentation Tools}: LaTex, MS Word.}
+
+\vspace{-1em}
+\section{Positions of Responsibility}
+\begin{itemize}
+\item \textbf{{Club Secretary}} at IISER Kolkata Gym Club (2022-2023).
+
+\item \textbf{{Team captain}} leading School team to victory on badminton regional level competition (2018).
+
+\end{itemize}
+\vspace{-1em}
+\section{Others}
+\cvlistitem{Hobbies: Bodybuilding, Powerlifting, Badminton, Speed cubing}
+\cvlistitem{Languages: Tamil, English.}
+
+\vspace{-0.1em}
+\section{Declaration}
+{I do hereby declare that all the details furnished above are true to the best of my knowledge and belief.}\\
+
+{Place: City, State (Country)\hspace{25em} (N Devharish)}\\
+{Date: 24th July, 2025}
+
+
+\end{document}
+
+
+%% end of file `template.tex'.

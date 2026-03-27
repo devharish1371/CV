@@ -1,0 +1,675 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>N Devharish — AI/ML Researcher & Statistician</title>
+    <meta name="description"
+        content="Personal portfolio of N Devharish — M.Tech at IIT Madras, specializing in AI/ML, Causal Discovery, and Data Science.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- Neural Network Canvas (global background) -->
+    <canvas id="particles"></canvas>
+
+    <!-- Navigation -->
+    <div class="scroll-progress" id="scrollProgress"></div>
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#hero" class="nav-logo">
+                <span class="logo-bracket">&lt;</span>ND<span class="logo-bracket">/&gt;</span>
+                <span class="status-beacon" title="Open to opportunities"></span>
+            </a>
+            <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">
+                <span class="hamburger"></span>
+            </button>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#about">About</a></li>
+                <li><a href="#journey">Journey</a></li>
+                <li><a href="#research">Research</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#contact">Contact</a></li>
+                <li>
+                    <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme">
+                        <i class="fas fa-moon" id="themeIcon"></i>
+                    </button>
+                </li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section - Terminal Style -->
+    <section class="hero" id="hero">
+        <div class="hero-content">
+            <div class="terminal hero-anim hero-anim-1">
+                <div class="terminal-bar">
+                    <span class="terminal-dot red"></span>
+                    <span class="terminal-dot yellow"></span>
+                    <span class="terminal-dot green"></span>
+                    <span class="terminal-title">devharish@portfolio ~ %</span>
+                </div>
+                <div class="terminal-body">
+                    <div class="terminal-line">
+                        <span class="terminal-prompt">$</span>
+                        <span class="terminal-cmd">whoami</span>
+                    </div>
+                    <div class="terminal-output">
+                        <h1 class="hero-name">N Devharish</h1>
+                    </div>
+                    <div class="terminal-line">
+                        <span class="terminal-prompt">$</span>
+                        <span class="terminal-cmd">cat role.txt</span>
+                    </div>
+                    <div class="terminal-output typing-container">
+                        <span class="typing-text" id="typingText"></span><span class="typing-cursor">█</span>
+                    </div>
+                    <div class="terminal-line">
+                        <span class="terminal-prompt">$</span>
+                        <span class="terminal-cmd">echo $LOCATION</span>
+                    </div>
+                    <div class="terminal-output">IIT Madras, Chennai</div>
+                    <div class="terminal-line">
+                        <span class="terminal-prompt">$</span>
+                        <span class="terminal-cmd">cat latest_achievement.txt</span>
+                    </div>
+                    <div class="terminal-output">
+                        <span class="terminal-highlight">🎉 Paper accepted @ EMNLP Findings 2025</span>
+                    </div>
+                </div>
+            </div>
+            <div class="hero-actions hero-anim hero-anim-2">
+                <a href="https://github.com/devharish1371" target="_blank" class="hero-chip">
+                    <i class="fab fa-github"></i> GitHub
+                </a>
+                <a href="https://www.linkedin.com/in/devharish-n" target="_blank" class="hero-chip">
+                    <i class="fab fa-linkedin"></i> LinkedIn
+                </a>
+                <a href="#research" class="hero-chip">
+                    <i class="fas fa-flask"></i> Research
+                </a>
+            </div>
+            <div class="scroll-cue hero-anim hero-anim-3">
+                <span>scroll to explore</span>
+                <div class="scroll-line"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SVG Wave Divider -->
+    <div class="wave-divider">
+        <svg viewBox="0 0 1440 60" preserveAspectRatio="none">
+            <path d="M0,40 C240,10 480,50 720,30 C960,10 1200,50 1440,25 L1440,60 L0,60 Z" class="wave-fill" />
+        </svg>
+    </div>
+
+    <!-- About -->
+    <section class="section section-alt" id="about">
+        <div class="container">
+            <div class="about-intro reveal">
+                <p class="about-lead">I build AI systems that don't just <em>predict</em> — they
+                    <strong>understand</strong>.
+                </p>
+                <p class="about-sub">Researcher at the intersection of causality, LLMs, and reinforcement learning.</p>
+            </div>
+            <div class="stats-strip reveal">
+                <div class="stat-item">
+                    <span class="stat-number" data-target="1">0</span>
+                    <span class="stat-label">Published Paper</span>
+                    <span class="stat-venue">EMNLP 2025</span>
+                </div>
+                <div class="stat-divider"></div>
+                <div class="stat-item">
+                    <span class="stat-number" data-target="3">0</span>
+                    <span class="stat-label">Research Papers</span>
+                </div>
+                <div class="stat-divider"></div>
+                <div class="stat-item">
+                    <span class="stat-number" data-target="5">0</span>
+                    <span class="stat-label">Projects Shipped</span>
+                </div>
+                <div class="stat-divider"></div>
+                <div class="stat-item">
+                    <span class="stat-number" data-target="1">0</span>
+                    <span class="stat-label">Industry Internship</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Wave -->
+    <div class="wave-divider wave-flip">
+        <svg viewBox="0 0 1440 60" preserveAspectRatio="none">
+            <path d="M0,40 C240,10 480,50 720,30 C960,10 1200,50 1440,25 L1440,60 L0,60 Z" class="wave-fill" />
+        </svg>
+    </div>
+
+    <!-- Journey - Epoch Timeline -->
+    <section class="section" id="journey">
+        <div class="container">
+            <h2 class="section-title reveal">
+                <span class="section-number">01</span> Journey
+                <span class="epoch-label">// training_epochs</span>
+            </h2>
+            <div class="epoch-timeline">
+                <div class="epoch-track"></div>
+                <div class="epoch-card reveal" data-epoch="E4">
+                    <div class="epoch-marker"><span>E4</span></div>
+                    <div class="epoch-content">
+                        <div class="epoch-header">
+                            <h3>M.Tech — IIT Madras</h3>
+                            <span class="epoch-badge">CGPA: 7.57</span>
+                            <button class="expand-btn" aria-label="Show details"><i class="fas fa-plus"></i></button>
+                        </div>
+                        <p class="epoch-field">Industrial Mathematics & Scientific Computing</p>
+                        <div class="epoch-date">2025 → present</div>
+                        <div class="journey-card-details">
+                            <p>Advanced coursework in industrial mathematics with focus on scientific computing
+                                applications in AI/ML.</p>
+                            <p><i class="fas fa-map-marker-alt"></i> Chennai, Tamil Nadu</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="epoch-card reveal" data-epoch="E3">
+                    <div class="epoch-marker"><span>E3</span></div>
+                    <div class="epoch-content">
+                        <div class="epoch-header">
+                            <h3>BS-MS — IISER Kolkata</h3>
+                            <span class="epoch-badge">CGPA: 7.07</span>
+                            <button class="expand-btn" aria-label="Show details"><i class="fas fa-plus"></i></button>
+                        </div>
+                        <p class="epoch-field">Mathematical Sciences + Minor in Computational & Data Sciences</p>
+                        <div class="epoch-date">2020 — 2025</div>
+                        <div class="journey-card-details">
+                            <p>5-year integrated program blending pure mathematics with computational science. Thesis on
+                                LLMs and Causal Discovery.</p>
+                            <a href="https://drive.google.com/file/d/12pbgujfsPmoK-hHZXGh6c9_03i9g879M/view?usp=sharing"
+                                target="_blank" class="detail-link"><i class="fas fa-external-link-alt"></i> View
+                                Degree</a>
+                            <p><i class="fas fa-map-marker-alt"></i> Nadia, West Bengal</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="epoch-card reveal" data-epoch="E2">
+                    <div class="epoch-marker"><span>E2</span></div>
+                    <div class="epoch-content">
+                        <div class="epoch-header">
+                            <h3>12th Grade — CBSE</h3>
+                            <span class="epoch-badge">87%</span>
+                            <button class="expand-btn" aria-label="Show details"><i class="fas fa-plus"></i></button>
+                        </div>
+                        <p class="epoch-field">Achariya Bala Siksha Mandir, Puducherry</p>
+                        <div class="epoch-date">2019</div>
+                        <div class="journey-card-details">
+                            <p><i class="fas fa-map-marker-alt"></i> Puducherry</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="epoch-card reveal" data-epoch="E1">
+                    <div class="epoch-marker"><span>E1</span></div>
+                    <div class="epoch-content">
+                        <div class="epoch-header">
+                            <h3>10th Grade — CBSE</h3>
+                            <span class="epoch-badge">10/10</span>
+                            <button class="expand-btn" aria-label="Show details"><i class="fas fa-plus"></i></button>
+                        </div>
+                        <p class="epoch-field">Achariya Bala Siksha Mandir, Puducherry</p>
+                        <div class="epoch-date">2017</div>
+                        <div class="journey-card-details">
+                            <a href="https://drive.google.com/file/d/1L7bklQjBlrcIwT7ZyuiMBuDnw9HG4MQp/view?usp=sharing"
+                                target="_blank" class="detail-link"><i class="fas fa-external-link-alt"></i> View
+                                Certificate</a>
+                            <p><i class="fas fa-map-marker-alt"></i> Puducherry</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Wave -->
+    <div class="wave-divider">
+        <svg viewBox="0 0 1440 60" preserveAspectRatio="none">
+            <path d="M0,40 C240,10 480,50 720,30 C960,10 1200,50 1440,25 L1440,60 L0,60 Z" class="wave-fill-alt" />
+        </svg>
+    </div>
+
+    <!-- Research & Experience -->
+    <section class="section section-alt" id="research">
+        <div class="container">
+            <h2 class="section-title reveal">
+                <span class="section-number">02</span> Research & Experience
+            </h2>
+
+
+            <!-- Accordion Items -->
+            <div class="accordion">
+                <!-- FEATURED: Published Paper -->
+                <div class="accordion-item reveal featured" data-accent="published">
+                    <button class="accordion-header">
+                        <div class="accordion-meta">
+                            <span class="accordion-type">PUBLISHED · EMNLP FINDINGS 2025</span>
+                            <span class="accordion-date">Aug — Nov 2024</span>
+                        </div>
+                        <h3 class="accordion-title">Causal-LLM — A Unified Framework for Causal Inference with LLMs</h3>
+                        <p class="accordion-company"><i class="fas fa-microscope"></i> IISER Kolkata — Dr. Kripabandhu
+                            Ghosh</p>
+                        <div class="accordion-tags-preview">
+                            <span>LLMs</span><span>Causal Inference</span><span>Data-Driven</span><span>Prompt
+                                Engineering</span>
+                        </div>
+                        <div class="accordion-toggle"><i class="fas fa-chevron-down"></i></div>
+                    </button>
+                    <div class="accordion-body">
+                        <ul>
+                            <li>Proposed a <strong>unified framework</strong> to systematically evaluate LLMs' ability
+                                to infer causality by integrating generative knowledge and data-driven methods.</li>
+                            <li>Explored two approaches: (1) <strong>prompt-based</strong> full-graph discovery using
+                                LLMs' domain knowledge, and (2) <strong>data-driven</strong> modeling of multivariate
+                                statistical dependencies.</li>
+                        </ul>
+                        <div class="accordion-footer">
+                            <a href="https://drive.google.com/file/d/1gAG9F5rYV3RaF7IIAeeRcThkkSMQcWkQ/view?usp=sharing"
+                                target="_blank" class="detail-link"><i class="fas fa-file-pdf"></i> View Paper</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="accordion-item reveal" data-accent="internship">
+                    <button class="accordion-header">
+                        <div class="accordion-meta">
+                            <span class="accordion-type">INTERNSHIP</span>
+                            <span class="accordion-date">Aug 2024 — Apr 2025</span>
+                        </div>
+                        <h3 class="accordion-title">Ideation AI — Autonomous Research Idea Generation</h3>
+                        <p class="accordion-company"><i class="fas fa-building"></i> AGC Asia Pacific</p>
+                        <div class="accordion-tags-preview">
+                            <span>Agentic AI</span><span>Knowledge Graphs</span><span>MCTS</span>
+                        </div>
+                        <div class="accordion-toggle"><i class="fas fa-chevron-down"></i></div>
+                    </button>
+                    <div class="accordion-body">
+                        <ul>
+                            <li>Developed <strong>Research Agent</strong> — a framework combining knowledge graph
+                                construction, Monte Carlo Tree Search, and structured extraction to automate scientific
+                                ideation from literature.</li>
+                            <li>Enabled systematic, traceable hypothesis generation with <strong>0.79 average quality
+                                    score</strong> across 5 novel proposals derived from 10 source papers.</li>
+                        </ul>
+                        <div class="accordion-footer">
+                            <a href="https://drive.google.com/file/d/1zvwGQnBtqLk5D8PKr_AqmdhWGrTkAs5w/view?usp=sharing"
+                                target="_blank" class="detail-link"><i class="fas fa-file-pdf"></i> View Report</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="accordion-item reveal" data-accent="thesis">
+                    <button class="accordion-header">
+                        <div class="accordion-meta">
+                            <span class="accordion-type">MS THESIS</span>
+                            <span class="accordion-date">Aug 2024 — Apr 2025</span>
+                        </div>
+                        <h3 class="accordion-title">LLMs through the Lens of Causality</h3>
+                        <p class="accordion-company"><i class="fas fa-microscope"></i> IISER Kolkata — Dr. Kripabandhu
+                            Ghosh</p>
+                        <div class="accordion-tags-preview">
+                            <span>LLMs</span><span>RL</span><span>Causality</span><span>PyTorch</span>
+                        </div>
+                        <div class="accordion-toggle"><i class="fas fa-chevron-down"></i></div>
+                    </button>
+                    <div class="accordion-body">
+                        <ul>
+                            <li>Investigated integrating LLMs' generative knowledge into reinforcement learning–based
+                                models for causal discovery.</li>
+                            <li>Explored how transformers can capture structural causal relationships in observational
+                                data.</li>
+                        </ul>
+                        <div class="accordion-footer">
+                            <a href="https://drive.google.com/file/d/14tFJ9OQokNRrnvgm9mV7BBi_alD10x1r/view?usp=sharing"
+                                target="_blank" class="detail-link"><i class="fas fa-file-pdf"></i> View Thesis</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="accordion-item reveal" data-accent="research">
+                    <button class="accordion-header">
+                        <div class="accordion-meta">
+                            <span class="accordion-type">RESEARCH</span>
+                            <span class="accordion-date">Nov 2024 — Jan 2025</span>
+                        </div>
+                        <h3 class="accordion-title">SYNC — Synergizing Generative Knowledge for Causal DAG Discovery
+                        </h3>
+                        <p class="accordion-company"><i class="fas fa-microscope"></i> IISER Kolkata — Dr. Kripabandhu
+                            Ghosh</p>
+                        <div class="accordion-tags-preview">
+                            <span>Generative AI</span><span>Dual-Encoder</span><span>DAGs</span>
+                        </div>
+                        <div class="accordion-toggle"><i class="fas fa-chevron-down"></i></div>
+                    </button>
+                    <div class="accordion-body">
+                        <ul>
+                            <li>Developed <strong>SYNC</strong> — combining generative priors, RL, and a dual-encoder
+                                architecture.</li>
+                            <li>Addressed mixed and non-linear data types with reduced computational overhead.</li>
+                            <li>Enhanced scalability in causal discovery tasks.</li>
+                        </ul>
+                        <div class="accordion-footer">
+                            <a href="https://drive.google.com/file/d/1UDhA7kpMbiI0_7AnLKZLLfDn2B0zzKZk/view?usp=sharing"
+                                target="_blank" class="detail-link"><i class="fas fa-file-pdf"></i> View Paper</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Wave -->
+    <div class="wave-divider wave-flip">
+        <svg viewBox="0 0 1440 60" preserveAspectRatio="none">
+            <path d="M0,40 C240,10 480,50 720,30 C960,10 1200,50 1440,25 L1440,60 L0,60 Z" class="wave-fill-alt" />
+        </svg>
+    </div>
+
+    <!-- Projects with Data Viz Cards -->
+    <section class="section" id="projects">
+        <div class="container">
+            <h2 class="section-title reveal">
+                <span class="section-number">03</span> Projects
+                <span class="epoch-label">// experiments</span>
+            </h2>
+            <div class="projects-grid">
+                <div class="project-card reveal">
+                    <div class="project-card-inner">
+                        <div class="project-front">
+                            <canvas class="project-viz"></canvas>
+                            <h3>LLM-Augmented Anomaly Detection</h3>
+                            <p class="project-subtitle">Financial Markets</p>
+                            <div class="project-peek-tags">
+                                <span>FAISS</span><span>Groq</span><span>BERT</span>
+                            </div>
+                            <span class="flip-hint"><i class="fas fa-hand-pointer"></i> Click for details</span>
+                        </div>
+                        <div class="project-back">
+                            <p>Modular quant framework using benchmark-adjusted Z-scores and volatility-regime modeling.
+                                Multi-source news retrieval with Sentence-BERT embeddings and FAISS similarity search.
+                                LLM-powered causal attribution.</p>
+                            <div class="project-back-links">
+                                <a href="https://github.com/devharish1371/Projects/tree/d805ed82b4096f956184f7dd473a9507be1648aa/quant_analysis"
+                                    target="_blank"><i class="fab fa-github"></i> Code</a>
+                            </div>
+                            <span class="flip-hint"><i class="fas fa-undo"></i> Back</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-card reveal">
+                    <div class="project-card-inner">
+                        <div class="project-front">
+                            <canvas class="project-viz"></canvas>
+                            <h3>ML & Network Analysis</h3>
+                            <p class="project-subtitle">Rock Sample Classification</p>
+                            <div class="project-peek-tags">
+                                <span>PCA</span><span>Random Forest</span><span>SVM</span>
+                            </div>
+                            <span class="flip-hint"><i class="fas fa-hand-pointer"></i> Click for details</span>
+                        </div>
+                        <div class="project-back">
+                            <p>Spectral reflectance classification using PCA for dimensionality reduction, Random Forest
+                                and SVM for classification, with agglomerative hierarchical clustering.</p>
+                            <div class="project-back-links">
+                                <a href="https://github.com/devharish1371/Projects" target="_blank"><i
+                                        class="fab fa-github"></i> Code</a>
+                            </div>
+                            <span class="flip-hint"><i class="fas fa-undo"></i> Back</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-card reveal">
+                    <div class="project-card-inner">
+                        <div class="project-front">
+                            <canvas class="project-viz"></canvas>
+                            <h3>Context-aware Sentiment Analysis</h3>
+                            <p class="project-subtitle">Transformer Models</p>
+                            <div class="project-peek-tags">
+                                <span>LLMs</span><span>Probing</span><span>NLP</span>
+                            </div>
+                            <span class="flip-hint"><i class="fas fa-hand-pointer"></i> Click for details</span>
+                        </div>
+                        <div class="project-back">
+                            <p>Extracted contextual embeddings from LLMs through probing techniques. Analyzed earliest
+                                embedding layers for sentiment information using linear layers.</p>
+                            <div class="project-back-links">
+                                <a href="https://github.com/devharish1371/Projects" target="_blank"><i
+                                        class="fab fa-github"></i> Code</a>
+                            </div>
+                            <span class="flip-hint"><i class="fas fa-undo"></i> Back</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-card reveal">
+                    <div class="project-card-inner">
+                        <div class="project-front">
+                            <canvas class="project-viz"></canvas>
+                            <h3>Graph-based Anomaly Detection</h3>
+                            <p class="project-subtitle">Financial Networks</p>
+                            <div class="project-peek-tags">
+                                <span>GNNs</span><span>Graphs</span><span>Clustering</span>
+                            </div>
+                            <span class="flip-hint"><i class="fas fa-hand-pointer"></i> Click for details</span>
+                        </div>
+                        <div class="project-back">
+                            <p>Detected anomalies in financial transactions using graph theory, GNNs, unsupervised
+                                learning, and clustering algorithms.</p>
+                            <div class="project-back-links">
+                                <a href="https://github.com/devharish1371/Projects" target="_blank"><i
+                                        class="fab fa-github"></i> Code</a>
+                            </div>
+                            <span class="flip-hint"><i class="fas fa-undo"></i> Back</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-card reveal">
+                    <div class="project-card-inner">
+                        <div class="project-front">
+                            <canvas class="project-viz"></canvas>
+                            <h3>Image Classification with CNNs</h3>
+                            <p class="project-subtitle">Deep Learning</p>
+                            <div class="project-peek-tags">
+                                <span>CNN</span><span>MNIST</span><span>CIFAR</span>
+                            </div>
+                            <span class="flip-hint"><i class="fas fa-hand-pointer"></i> Click for details</span>
+                        </div>
+                        <div class="project-back">
+                            <p>Built and trained convolutional neural networks for image classification on MNIST,
+                                CIFAR-10, and CIFAR-100 datasets.</p>
+                            <div class="project-back-links">
+                                <a href="https://github.com/devharish1371/Projects" target="_blank"><i
+                                        class="fab fa-github"></i> Code</a>
+                            </div>
+                            <span class="flip-hint"><i class="fas fa-undo"></i> Back</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Wave -->
+    <div class="wave-divider">
+        <svg viewBox="0 0 1440 60" preserveAspectRatio="none">
+            <path d="M0,40 C240,10 480,50 720,30 C960,10 1200,50 1440,25 L1440,60 L0,60 Z" class="wave-fill" />
+        </svg>
+    </div>
+
+    <!-- Skills - Force-Directed Graph -->
+    <section class="section section-alt" id="skills">
+        <div class="container">
+            <h2 class="section-title reveal">
+                <span class="section-number">04</span> Tech Stack
+                <span class="epoch-label">// model.layers</span>
+            </h2>
+            <div class="skills-categories reveal">
+                <div class="skill-cat"><button class="skill-cat-btn active" data-category="all">All</button></div>
+                <div class="skill-cat"><button class="skill-cat-btn" data-category="lang">Languages</button></div>
+                <div class="skill-cat"><button class="skill-cat-btn" data-category="ml">ML / AI</button></div>
+                <div class="skill-cat"><button class="skill-cat-btn" data-category="stats">Statistics</button></div>
+                <div class="skill-cat"><button class="skill-cat-btn" data-category="tools">Tools</button></div>
+            </div>
+            <div class="skills-graph-wrap reveal">
+                <canvas id="skillsGraph" class="skills-graph-canvas"></canvas>
+                <div class="skills-legend">
+                    <span class="legend-dot lang"></span> Languages
+                    <span class="legend-dot ml"></span> ML / AI
+                    <span class="legend-dot stats"></span> Statistics
+                    <span class="legend-dot tools"></span> Tools
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Wave -->
+    <div class="wave-divider wave-flip">
+        <svg viewBox="0 0 1440 60" preserveAspectRatio="none">
+            <path d="M0,40 C240,10 480,50 720,30 C960,10 1200,50 1440,25 L1440,60 L0,60 Z" class="wave-fill" />
+        </svg>
+    </div>
+
+    <!-- Coursework -->
+    <section class="section" id="coursework">
+        <div class="container">
+            <h2 class="section-title reveal">
+                <span class="section-number">05</span> Coursework
+            </h2>
+            <div class="coursework-wrap reveal">
+                <div class="course-reveal-group">
+                    <button class="course-toggle">
+                        <span>Key Courses <small>@ IISER Kolkata</small></span>
+                        <i class="fas fa-chevron-down"></i>
+                    </button>
+                    <div class="course-reveal-content">
+                        <div class="course-chips">
+                            <span>Machine Learning & Network Analysis</span>
+                            <span>Natural Language Processing</span>
+                            <span>AI & Search Methods</span>
+                            <span>Information Retrieval & Web Search</span>
+                            <span>Statistical Inference</span>
+                            <span>Linear Models</span>
+                            <span>Regression Analysis</span>
+                            <span>Non-Parametric Statistics</span>
+                            <span>Probability II</span>
+                            <span>Graph Theory & Combinatorics</span>
+                            <span>Statistics I</span>
+                        </div>
+                        <a href="https://drive.google.com/file/d/1P47MwgApTH3fuE_muqsX-3KOy8ouX_mz/view?usp=sharing"
+                            target="_blank" class="detail-link"><i class="fas fa-external-link-alt"></i> Full
+                            Transcript</a>
+                    </div>
+                </div>
+                <div class="course-reveal-group">
+                    <button class="course-toggle">
+                        <span>Labs</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </button>
+                    <div class="course-reveal-content">
+                        <div class="course-chips">
+                            <span>Intro to Computation (Python)</span>
+                            <span>Programming & Data Structures I (C)</span>
+                            <span>ML & Network Analysis (Python)</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="certification-card reveal">
+                    <div class="cert-badge"><i class="fas fa-award"></i></div>
+                    <div>
+                        <h4>Data Mining</h4>
+                        <p>NPTEL — IIT Kharagpur · <strong>90%</strong></p>
+                    </div>
+                    <a href="https://drive.google.com/file/d/1swX1tLinKesLIdON7zocIqaNMroDd1LY/view?usp=drivesdk"
+                        target="_blank" class="cert-link"><i class="fas fa-external-link-alt"></i></a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact -->
+    <section class="section section-alt" id="contact">
+        <div class="container">
+            <h2 class="section-title reveal">
+                <span class="section-number">06</span> Let's Connect
+            </h2>
+            <div class="contact-content reveal">
+                <p class="contact-lead">Open to <strong>AI/ML</strong>, <strong>Data Science</strong> &
+                    <strong>Research</strong> roles.
+                </p>
+                <div class="contact-grid">
+                    <a href="mailto:ndevharish@gmail.com" class="contact-tile">
+                        <div class="contact-tile-icon"><i class="fas fa-envelope"></i></div>
+                        <span class="contact-tile-label">Email</span>
+                        <span class="contact-tile-hint">ndevharish@gmail.com</span>
+                    </a>
+                    <a href="https://www.linkedin.com/in/devharish-n" target="_blank" class="contact-tile">
+                        <div class="contact-tile-icon"><i class="fab fa-linkedin"></i></div>
+                        <span class="contact-tile-label">LinkedIn</span>
+                        <span class="contact-tile-hint">/in/devharish-n</span>
+                    </a>
+                    <a href="https://github.com/devharish1371" target="_blank" class="contact-tile">
+                        <div class="contact-tile-icon"><i class="fab fa-github"></i></div>
+                        <span class="contact-tile-label">GitHub</span>
+                        <span class="contact-tile-hint">devharish1371</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-inner">
+            <p>Built with <span class="footer-heart">&lt;3</span> and lots of ☕ by <strong>N Devharish</strong></p>
+            <div class="footer-links">
+                <a href="https://github.com/devharish1371" target="_blank"><i class="fab fa-github"></i></a>
+                <a href="https://www.linkedin.com/in/devharish-n" target="_blank"><i class="fab fa-linkedin"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top -->
+    <button class="back-to-top" id="backToTop" aria-label="Back to top">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <!-- Easter Egg Modal -->
+    <div class="easter-egg-modal" id="easterEgg">
+        <div class="easter-egg-content">
+            <button class="easter-close" id="easterClose">&times;</button>
+            <h3>🎮 You found the secret!</h3>
+            <div class="fun-facts">
+                <p>☕ <strong>Coffee consumed during thesis:</strong> ~542 cups</p>
+                <p>🐛 <strong>Bugs squashed:</strong> Too many to count</p>
+                <p>⌨️ <strong>Favorite shortcut:</strong> Ctrl+Z (undo life decisions)</p>
+                <p>🤖 <strong>First ML model:</strong> A linear regressor that predicted... nothing useful</p>
+                <p>📊 <strong>Hours staring at loss curves:</strong> ∞</p>
+                <p>🎯 <strong>Life objective:</strong> minimize regret(t) ∀ t</p>
+            </div>
+            <p class="easter-hint">↑ ↑ ↓ ↓ ← → ← → B A — nice work!</p>
+        </div>
+    </div>
+
+    <!-- Skill Tooltip -->
+    <div class="skill-tooltip" id="skillTooltip"></div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
